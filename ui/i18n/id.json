@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} sudah dicopot. Sekarang kamu memakai {name}.",
  "{old} stays installed: it's still running.": "{old} tetap terpasang: masih berjalan.",
  "{old} stays installed: its saves couldn't come along.": "{old} tetap terpasang: simpanannya tidak bisa ikut pindah.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} tetap terpasang: pintasannya tidak bisa pindah ke {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} tetap terpasang: pintasannya tidak bisa pindah ke {name}.",
+ "Used for {name}": "Dipakai untuk {name}"
 }

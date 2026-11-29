@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} kaldırıldı. Artık {name} kullanıyorsun.",
  "{old} stays installed: it's still running.": "{old} yüklü kalıyor: hâlâ çalışıyor.",
  "{old} stays installed: its saves couldn't come along.": "{old} yüklü kalıyor: kayıtları taşınamadı.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} yüklü kalıyor: kısayolları {name} sürümüne geçemedi."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} yüklü kalıyor: kısayolları {name} sürümüne geçemedi.",
+ "Used for {name}": "{name} için kullanıldı"
 }

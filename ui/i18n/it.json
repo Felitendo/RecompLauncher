@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} è stato disinstallato. Ora usi {name}.",
  "{old} stays installed: it's still running.": "{old} resta installato: è ancora in esecuzione.",
  "{old} stays installed: its saves couldn't come along.": "{old} resta installato: i suoi salvataggi non hanno potuto seguirti.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} resta installato: i suoi collegamenti non hanno potuto passare a {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} resta installato: i suoi collegamenti non hanno potuto passare a {name}.",
+ "Used for {name}": "Usato per {name}"
 }

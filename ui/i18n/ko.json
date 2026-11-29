@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old}을 제거했습니다. 이제 {name}을 사용합니다.",
  "{old} stays installed: it's still running.": "{old}은 그대로 둡니다: 아직 실행 중입니다.",
  "{old} stays installed: its saves couldn't come along.": "{old}은 그대로 둡니다: 저장 데이터를 옮기지 못했습니다.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old}은 그대로 둡니다: 바로 가기를 {name}으로 옮기지 못했습니다."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old}은 그대로 둡니다: 바로 가기를 {name}으로 옮기지 못했습니다.",
+ "Used for {name}": "{name}에 사용됨"
 }

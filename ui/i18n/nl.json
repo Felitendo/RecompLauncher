@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} is verwijderd. Je gebruikt nu {name}.",
  "{old} stays installed: it's still running.": "{old} blijft geïnstalleerd: het draait nog.",
  "{old} stays installed: its saves couldn't come along.": "{old} blijft geïnstalleerd: de voortgang ervan kon niet mee.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} blijft geïnstalleerd: de snelkoppelingen konden niet naar {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} blijft geïnstalleerd: de snelkoppelingen konden niet naar {name}.",
+ "Used for {name}": "Gebruikt voor {name}"
 }

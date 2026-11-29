@@ -3831,5 +3831,6 @@
  "{old} is uninstalled. You're on {name} now.": "Đã gỡ cài đặt {old}. Giờ bạn đang dùng {name}.",
  "{old} stays installed: it's still running.": "{old} vẫn được giữ lại: nó vẫn đang chạy.",
  "{old} stays installed: its saves couldn't come along.": "{old} vẫn được giữ lại: không chuyển được bản lưu của nó.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} vẫn được giữ lại: không chuyển được lối tắt của nó sang {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} vẫn được giữ lại: không chuyển được lối tắt của nó sang {name}.",
+ "Used for {name}": "Đã dùng cho {name}"
 }

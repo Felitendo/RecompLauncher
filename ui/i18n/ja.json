@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} をアンインストールしました。これからは {name} です。",
  "{old} stays installed: it's still running.": "{old} はアンインストールしません：まだ起動中です。",
  "{old} stays installed: its saves couldn't come along.": "{old} はアンインストールしません：セーブを移せませんでした。",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} はアンインストールしません：ショートカットを {name} に移せませんでした。"
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} はアンインストールしません：ショートカットを {name} に移せませんでした。",
+ "Used for {name}": "{name} で使用"
 }

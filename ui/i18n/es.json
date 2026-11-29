@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} se ha desinstalado. Ahora usas {name}.",
  "{old} stays installed: it's still running.": "{old} sigue instalado: todavía se está ejecutando.",
  "{old} stays installed: its saves couldn't come along.": "{old} sigue instalado: sus partidas guardadas no pudieron venir.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} sigue instalado: sus accesos directos no pudieron pasar a {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} sigue instalado: sus accesos directos no pudieron pasar a {name}.",
+ "Used for {name}": "Usado con {name}"
 }

@@ -413,5 +413,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} is uninstalled. You're on {name} now.",
  "{old} stays installed: it's still running.": "{old} stays installed: it's still running.",
  "{old} stays installed: its saves couldn't come along.": "{old} stays installed: its saves couldn't come along.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} stays installed: its shortcuts couldn't move to {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} stays installed: its shortcuts couldn't move to {name}.",
+ "Used for {name}": "Used for {name}"
 }

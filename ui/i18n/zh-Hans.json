@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} 已卸载。你现在用的是 {name}。",
  "{old} stays installed: it's still running.": "{old} 仍保留安装：它还在运行。",
  "{old} stays installed: its saves couldn't come along.": "{old} 仍保留安装：它的存档无法迁移。",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} 仍保留安装：它的快捷方式无法转到 {name}。"
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} 仍保留安装：它的快捷方式无法转到 {name}。",
+ "Used for {name}": "已用于 {name}"
 }

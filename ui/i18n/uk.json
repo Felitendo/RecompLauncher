@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "{old} видалено. Тепер у вас {name}.",
  "{old} stays installed: it's still running.": "{old} залишається встановленою: вона ще запущена.",
  "{old} stays installed: its saves couldn't come along.": "{old} залишається встановленою: її збереження не вдалося перенести.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} залишається встановленою: її ярлики не вдалося перенести на {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} залишається встановленою: її ярлики не вдалося перенести на {name}.",
+ "Used for {name}": "Використано для {name}"
 }

@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "ถอนการติดตั้ง {old} แล้ว ตอนนี้คุณใช้ {name}",
  "{old} stays installed: it's still running.": "{old} ยังติดตั้งอยู่: ยังทำงานอยู่",
  "{old} stays installed: its saves couldn't come along.": "{old} ยังติดตั้งอยู่: ย้ายเซฟของมันมาไม่ได้",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} ยังติดตั้งอยู่: ย้ายทางลัดของมันไปที่ {name} ไม่ได้"
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "{old} ยังติดตั้งอยู่: ย้ายทางลัดของมันไปที่ {name} ไม่ได้",
+ "Used for {name}": "ใช้กับ {name}"
 }

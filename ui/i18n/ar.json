@@ -3711,5 +3711,6 @@
  "{old} is uninstalled. You're on {name} now.": "أُلغي تثبيت {old}. أنت الآن على {name}.",
  "{old} stays installed: it's still running.": "يبقى {old} مثبَّتًا: ما زال يعمل.",
  "{old} stays installed: its saves couldn't come along.": "يبقى {old} مثبَّتًا: تعذّر نقل حفظه.",
- "{old} stays installed: its shortcuts couldn't move to {name}.": "يبقى {old} مثبَّتًا: تعذّر نقل اختصاراته إلى {name}."
+ "{old} stays installed: its shortcuts couldn't move to {name}.": "يبقى {old} مثبَّتًا: تعذّر نقل اختصاراته إلى {name}.",
+ "Used for {name}": "مستخدمة مع {name}"
 }
